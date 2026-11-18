@@ -1,27 +1,80 @@
-# 💫 About Me:
-🔭 I’m currently working on Full Stack Web Applications & Real-Time Systems  <br>👯 I’m looking to collaborate on Open Source & Innovative Web Projects  <br>🤝 I’m looking for help with Scalable System Design & DevOps  <br>🌱 I’m currently learning Advanced Backend Architecture & GenAI Integration  <br>💬 Ask me about React.js, Next.js, Node.js, PostgreSQL, and GitHub Profile Design  <br>⚡ Fun fact: I love turning complex ideas into clean and interactive developer experiences  
+<!-- ============================== HEADER ============================== -->
+<p align="center">
+  <img src="./assets/header.svg" alt="Soumik Debnath — Full Stack Developer" width="100%" />
+</p>
 
+<p align="center">
+  <a href="https://www.linkedin.com/in/soumik-debnath-1785a325a/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://x.com/SoumikD25377602"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+  <a href="https://github.com/SoumikDebnath001"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <img src="https://komarev.com/ghpvc/?username=SoumikDebnath001&label=Profile%20views&color=7F5AF0&style=for-the-badge" alt="Profile views" />
+</p>
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/http://linkedin.com/in/soumik-debnath-1785a325a/) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/@SoumikD25377602) 
+<!-- ============================== ABOUT ============================== -->
+<h2 align="center">💫 About Me</h2>
 
-# 💻 Tech Stack:
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Prisma](https://img.shields.io/badge/Prisma-3982CE?style=for-the-badge&logo=Prisma&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=SoumikDebnath001&theme=gruvbox_light&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=SoumikDebnath001&theme=gruvbox_light&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=SoumikDebnath001&theme=gruvbox_light&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+<p align="center">
+  <img src="./assets/about-card.svg" alt="About me: working on full stack web apps and real-time systems; open to collaborate on open source; learning advanced backend architecture and GenAI integration" width="90%" />
+</p>
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=SoumikDebnath001&theme=dracula&no-frame=false&no-bg=false&margin-w=4)
+<!-- ============================== TECH STACK ============================== -->
+<h2 align="center">💻 Tech Stack</h2>
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=js,java,react,nextjs,nodejs,express,tailwind,mongodb,postgres,prisma,docker,postman,git,github,githubactions&perline=8&theme=dark" alt="Tech stack" />
+  </a>
+</p>
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=SoumikDebnath001&limit=5&theme=radical&combine_all_yearly_contributions=true)
+<!-- ============================== STATS ============================== -->
+<h2 align="center">📊 GitHub Stats</h2>
 
----
-[![](https://komarev.com/ghpvc/?username=SoumikDebnath001&icon=0&color=0)](https://visitcount.itsvg.in)
+<p align="center">
+  <img height="170" src="https://github-readme-stats.shion.dev/api?username=SoumikDebnath001&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=7F5AF0&icon_color=2CB67D&text_color=C9D1D9&ring_color=7F5AF0" alt="GitHub stats" />
+  <img height="170" src="https://github-readme-stats.shion.dev/api/top-langs/?username=SoumikDebnath001&layout=compact&count_private=true&hide_border=true&bg_color=0D1117&title_color=7F5AF0&text_color=C9D1D9" alt="Top languages" />
+</p>
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=SoumikDebnath001&hide_border=true&background=0D1117&ring=7F5AF0&fire=2CB67D&currStreakNum=FFFFFF&currStreakLabel=7F5AF0&sideNums=FFFFFF&sideLabels=C9D1D9&dates=8B949E&stroke=30363D" alt="GitHub streak" />
+</p>
+
+<p align="center">
+  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=SoumikDebnath001&bg_color=0D1117&color=C9D1D9&line=7F5AF0&point=2CB67D&area=true&area_color=7F5AF0&hide_border=true" alt="Contribution activity graph" />
+</p>
+
+<!-- ============================== TROPHIES ============================== -->
+<h2 align="center">🏆 GitHub Trophies</h2>
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=SoumikDebnath001&theme=darkhub&no-frame=true&no-bg=true&margin-w=6&row=1&column=7" alt="GitHub trophies" />
+</p>
+
+<!-- ============================== TOP REPOS ============================== -->
+<h2 align="center">🔝 Top Contributed Repos</h2>
+
+<p align="center">
+  <img src="https://github-contributor-stats.vercel.app/api?username=SoumikDebnath001&limit=5&theme=tokyonight&combine_all_yearly_contributions=true" alt="Top contributed repos" />
+</p>
+
+<!-- ============================== SNAKE ============================== -->
+<h2 align="center">🐍 Contribution Snake</h2>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SoumikDebnath001/SoumikDebnath001/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SoumikDebnath001/SoumikDebnath001/output/github-snake.svg" />
+    <img alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/SoumikDebnath001/SoumikDebnath001/output/github-snake-dark.svg" />
+  </picture>
+</p>
+
+<!-- ============================== QUOTE ============================== -->
+<h3 align="center">✍️ Random Dev Quote</h3>
+
+<p align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random dev quote" />
+</p>
+
+<!-- ============================== FOOTER ============================== -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F5AF0,50:38BDF8,100:2CB67D&height=120&section=footer" width="100%" alt="" />
+</p>
